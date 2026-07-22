@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>交通事故治療・むちうち施術｜しっとる整骨院【窓口負担0円】岡山市北区</title>
+<meta name="description" content="岡山市北区の交通事故治療・むちうち施術ならしっとる整骨院。自賠責保険適用で窓口負担0円。病院との併院・転院OK。保険会社とのやりとりもサポート。夜8時まで受付、予約優先制。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Zen+Maru+Gothic:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1b3a5c;
+  --navy-deep:#122a44;
+  --orange:#f07a1d;
+  --orange-dark:#d96a10;
+  --green:#00a651;
+  --green-dark:#008c44;
+  --cream:#fdf9f2;
+  --ivory:#faf5ec;
+  --line:#e5ddd0;
+  --red:#d33a2f;
+  --text:#2b2b2b;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+  font-family:'Noto Sans JP',sans-serif;
+  color:var(--text);
+  background:#fff;
+  line-height:1.8;
+  font-size:16px;
+  overflow-x:hidden;
+}
+img,svg,iframe{max-width:100%;display:block;}
+.wrap{max-width:680px;margin:0 auto;padding:0 20px;}
+
+/* ===== header ===== */
+.header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-in{
+  max-width:680px;margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:10px 16px;
+}
+.logo{display:flex;flex-direction:column;line-height:1.3;}
+.logo b{font-size:18px;color:var(--navy);letter-spacing:.05em;}
+.logo span{font-size:10px;color:#8a8171;letter-spacing:.1em;}
+.header-tel{
+  display:flex;align-items:center;gap:8px;
+  background:var(--green);color:#fff;
+  padding:8px 14px;border-radius:999px;
+  text-decoration:none;font-weight:700;font-size:14px;
+  box-shadow:0 3px 8px rgba(0,166,81,.3);
+}
+.header-tel svg{width:16px;height:16px;}
+
+/* ===== hero（写真FV） ===== */
+.hero{
+  position:relative;
+  background:url("images/hero.jpg") center 30%/cover no-repeat;
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(255,255,255,.72) 0%,rgba(255,255,255,.38) 42%,rgba(253,249,242,.55) 70%,#fdf9f2 96%);
+}
+.hero-in{
+  position:relative;z-index:2;
+  max-width:680px;margin:0 auto;
+  padding:30px 20px 26px;
+  text-align:center;
+}
+.hero-lead{
+  display:inline-block;
+  background:var(--navy);color:#fff;
+  font-weight:700;font-size:15px;
+  padding:6px 22px;border-radius:999px;
+  letter-spacing:.08em;
+  margin-bottom:14px;
+  box-shadow:0 3px 10px rgba(18,42,68,.3);
+}
+.hero h1{
+  font-size:clamp(27px,7.4vw,42px);
+  font-weight:900;
+  color:var(--navy-deep);
+  line-height:1.45;
+  letter-spacing:.02em;
+  text-shadow:2px 2px 0 #fff,-2px 2px 0 #fff,2px -2px 0 #fff,-2px -2px 0 #fff,0 3px 10px rgba(255,255,255,.9);
+}
+.hero h1 .em{color:var(--orange);font-size:1.15em;}
+.hero-sub{
+  margin-top:10px;
+  font-size:clamp(14px,3.9vw,17px);
+  font-weight:700;color:#453a29;
+  text-shadow:1px 1px 0 #fff,-1px 1px 0 #fff,1px -1px 0 #fff,-1px -1px 0 #fff,0 2px 8px rgba(255,255,255,.9);
+}
+.zero-box{
+  margin:20px auto 0;
+  display:inline-block;
+  background:#fff;
+  border:3px solid var(--red);
+  border-radius:16px;
+  padding:10px 30px 14px;
+  text-align:center;
+  box-shadow:0 8px 22px rgba(90,50,30,.22);
+}
+.zero-box .zl{font-size:13px;font-weight:700;color:var(--navy);letter-spacing:.05em;}
+.zero-box .zn{
+  font-size:46px;font-weight:900;color:var(--red);
+  line-height:1;letter-spacing:.02em;
+  font-family:'Zen Maru Gothic',sans-serif;
+}
+.zero-box .zn small{font-size:20px;}
+.hero-badges{
+  display:flex;justify-content:center;gap:10px;margin-top:20px;flex-wrap:wrap;
+}
+.hero-badge{
+  width:92px;height:92px;border-radius:50%;
+  background:#fff;
+  border:2.5px solid var(--orange);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  font-size:11px;font-weight:700;color:var(--navy);
+  text-align:center;line-height:1.4;
+  box-shadow:0 4px 12px rgba(90,50,30,.18);
+}
+.hero-badge b{font-size:15px;color:var(--orange);}
+.hero-note{
+  position:relative;z-index:2;
+  background:var(--navy-deep);
+  color:#cfe0f0;font-size:11px;
+  text-align:center;padding:8px 16px;
+}
+
+/* ===== CTA ===== */
+.cta{
+  background:linear-gradient(180deg,#fff7ec,#ffefdb);
+  border-top:1px solid #f3dfc2;border-bottom:1px solid #f3dfc2;
+  padding:30px 0 34px;
+}
+.cta-strong{background:linear-gradient(180deg,var(--navy),var(--navy-deep));border:none;}
+.cta-strong .cta-title{color:#fff;}
+.cta-strong .cta-note{color:#a9c2da;}
+.cta-title{
+  text-align:center;font-weight:900;
+  font-size:clamp(18px,5vw,22px);color:var(--navy-deep);
+  margin-bottom:4px;line-height:1.5;
+}
+.cta-note{text-align:center;font-size:12px;color:#8a7a5e;margin-bottom:16px;}
+.cta-btns{display:flex;flex-direction:column;gap:12px;max-width:480px;margin:0 auto;}
+.btn{
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  border-radius:14px;text-decoration:none;
+  font-weight:900;padding:16px 20px;
+  font-size:18px;letter-spacing:.03em;
+  transition:transform .15s ease;
+  position:relative;
+}
+.btn:active{transform:scale(.97);}
+.btn svg{width:24px;height:24px;flex-shrink:0;}
+.btn-line{
+  background:linear-gradient(180deg,#06c755,#00a63f);
+  color:#fff;
+  box-shadow:0 6px 0 #007c30,0 10px 20px rgba(0,166,63,.35);
+}
+.btn-tel{
+  background:linear-gradient(180deg,#ff9438,var(--orange));
+  color:#fff;
+  box-shadow:0 6px 0 #b85c0d,0 10px 20px rgba(240,122,29,.35);
+}
+.btn small{display:block;font-size:11px;font-weight:500;opacity:.9;}
+.btn .btn-inner{display:flex;flex-direction:column;align-items:flex-start;line-height:1.3;}
+.btn .arrow{
+  position:absolute;right:16px;top:50%;
+  width:10px;height:10px;
+  border-top:3px solid rgba(255,255,255,.9);border-right:3px solid rgba(255,255,255,.9);
+  transform:translateY(-50%) rotate(45deg);
+}
+.cta-tel-num{font-size:22px;}
+
+/* ===== sections ===== */
+section{padding:56px 0;}
+.sec-label{
+  text-align:center;font-size:12px;font-weight:700;
+  color:var(--orange);letter-spacing:.25em;margin-bottom:6px;
+}
+.sec-title{
+  text-align:center;font-weight:900;
+  font-size:clamp(22px,6vw,30px);
+  color:var(--navy-deep);line-height:1.5;
+  margin-bottom:28px;
+}
+.sec-title .em{color:var(--orange);}
+.sec-title .marker{background:linear-gradient(transparent 62%,#ffe08a 62%);}
+.photo{
+  border-radius:16px;overflow:hidden;
+  box-shadow:0 6px 18px rgba(90,70,40,.15);
+  margin-bottom:22px;
+}
+.photo img{width:100%;height:auto;}
+.photo-cap{
+  font-size:11px;color:#9a917f;text-align:right;margin:-16px 4px 20px;
+}
+
+/* 悩み */
+.nayami{background:var(--cream);}
+.nayami-list{display:flex;flex-direction:column;gap:10px;margin-bottom:22px;}
+.nayami-item{
+  background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:14px 16px;
+  display:flex;align-items:center;gap:12px;
+  font-weight:700;font-size:15px;
+  box-shadow:0 2px 6px rgba(90,70,40,.06);
+}
+.nayami-item .chk{
+  width:26px;height:26px;flex-shrink:0;border-radius:6px;
+  background:var(--orange);display:flex;align-items:center;justify-content:center;
+}
+.nayami-item .chk svg{width:16px;height:16px;}
+.nayami-close{
+  text-align:center;font-weight:900;
+  font-size:clamp(17px,4.6vw,21px);color:var(--navy-deep);
+  background:#fff;border:2.5px dashed var(--orange);
+  border-radius:14px;padding:18px 16px;line-height:1.7;
+}
+.nayami-close .em{color:var(--orange);font-size:1.15em;}
+
+/* 問題提起 */
+.risk{background:linear-gradient(180deg,#fff,#fdf3f2);}
+.risk-cards{display:flex;flex-direction:column;gap:14px;}
+.risk-card{
+  background:#fff;border:1px solid #f0d3d0;border-left:6px solid var(--red);
+  border-radius:12px;padding:18px;
+  box-shadow:0 3px 10px rgba(180,60,50,.08);
+}
+.risk-card h3{font-size:16px;color:var(--red);margin-bottom:6px;display:flex;align-items:center;gap:8px;}
+.risk-card h3 svg{width:22px;height:22px;flex-shrink:0;}
+.risk-card p{font-size:14px;}
+.risk-note{
+  margin-top:20px;text-align:center;
+  font-weight:900;font-size:clamp(16px,4.4vw,19px);
+  color:var(--navy-deep);line-height:1.8;
+}
+.risk-note .em{color:var(--red);background:linear-gradient(transparent 62%,#ffd9d5 62%);}
+
+/* 原因 */
+.cause{background:var(--navy-deep);color:#fff;}
+.cause .sec-title{color:#fff;}
+.cause-grid{
+  display:flex;gap:18px;align-items:flex-start;margin-bottom:20px;
+}
+.cause-xray{
+  flex:0 0 44%;
+  border-radius:14px;overflow:hidden;
+  border:1px solid rgba(255,255,255,.25);
+  box-shadow:0 8px 24px rgba(0,0,0,.4);
+  position:relative;
+}
+.cause-xray .tag{
+  position:absolute;left:0;bottom:0;right:0;
+  background:rgba(18,42,68,.85);
+  color:#8fd0ff;font-size:11px;font-weight:700;
+  text-align:center;padding:6px 8px;line-height:1.5;
+}
+.cause-text{flex:1;font-size:14px;color:#dbe6f2;}
+.cause-text b{color:#ffd27a;}
+.cause .point{
+  background:rgba(255,255,255,.08);
+  border:1px solid rgba(255,255,255,.18);
+  border-radius:14px;padding:18px;
+  font-size:15px;color:#fff;
+}
+.cause .point b{color:#ffd27a;}
+@media(max-width:520px){
+  .cause-grid{flex-direction:row;}
+  .cause-text{font-size:13px;line-height:1.75;}
+}
+
+/* 解決策・特徴 */
+.feature-list{display:flex;flex-direction:column;gap:18px;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:16px;
+  overflow:hidden;box-shadow:0 4px 14px rgba(90,70,40,.08);
+}
+.feature-photo img{width:100%;height:190px;object-fit:cover;}
+.feature-head{
+  display:flex;align-items:center;gap:12px;
+  padding:14px 18px;background:linear-gradient(90deg,#fff6ea,#fffdf8);
+  border-bottom:1px solid var(--line);
+}
+.feature-num{
+  font-family:'Zen Maru Gothic',sans-serif;
+  font-size:13px;font-weight:900;color:#fff;
+  background:var(--orange);border-radius:8px;
+  padding:4px 9px;line-height:1;flex-shrink:0;
+}
+.feature-head h3{font-size:17px;color:var(--navy-deep);line-height:1.5;}
+.feature-body{padding:16px 18px;font-size:14px;}
+
+/* ベネフィット */
+.benefit{background:linear-gradient(180deg,#f3f9f1,#eef7f4);}
+.benefit-list{display:flex;flex-direction:column;gap:10px;}
+.benefit-item{
+  background:#fff;border-radius:12px;padding:14px 16px;
+  display:flex;gap:12px;align-items:flex-start;
+  border:1px solid #d8e8dc;
+  font-size:15px;
+}
+.benefit-item .ico{
+  width:34px;height:34px;flex-shrink:0;border-radius:50%;
+  background:var(--green);display:flex;align-items:center;justify-content:center;
+}
+.benefit-item .ico svg{width:18px;height:18px;}
+.benefit-item b{color:var(--green-dark);}
+
+/* 流れ */
+.flow-list{display:flex;flex-direction:column;}
+.flow-step{
+  display:flex;gap:16px;position:relative;padding-bottom:26px;
+}
+.flow-step:last-child{padding-bottom:0;}
+.flow-step::before{
+  content:"";position:absolute;left:21px;top:46px;bottom:4px;
+  width:2px;background:#e8ddc9;
+}
+.flow-step:last-child::before{display:none;}
+.flow-num{
+  width:44px;height:44px;flex-shrink:0;border-radius:50%;
+  background:var(--navy);color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Zen Maru Gothic',sans-serif;font-weight:900;font-size:18px;
+  position:relative;z-index:1;
+}
+.flow-body{flex:1;background:var(--cream);border-radius:12px;padding:14px 16px;border:1px solid var(--line);}
+.flow-body h3{font-size:16px;color:var(--navy-deep);margin-bottom:4px;}
+.flow-body p{font-size:14px;}
+.flow-body .tip{
+  margin-top:8px;font-size:12px;background:#fff;border-radius:8px;
+  padding:8px 10px;color:#8a6b30;border:1px dashed #d9c48f;
+}
+
+/* 声 */
+.voice{background:var(--ivory);}
+.voice-card{
+  background:#fff;border-radius:16px;padding:20px 18px;
+  border:1px solid var(--line);margin-bottom:16px;
+  box-shadow:0 4px 12px rgba(90,70,40,.07);
+}
+.voice-head{display:flex;align-items:center;gap:14px;margin-bottom:10px;}
+.voice-avatar{
+  width:52px;height:52px;flex-shrink:0;border-radius:50%;
+  background:var(--navy);color:#fff;
+  display:flex;align-items:center;justify-content:center;
+  font-weight:900;font-size:20px;font-family:'Zen Maru Gothic',sans-serif;
+}
+.voice-avatar.f{background:#c96a80;}
+.voice-avatar.g{background:#5c8a5e;}
+.voice-meta b{display:block;font-size:15px;color:var(--navy-deep);}
+.voice-meta span{font-size:12px;color:#8a8171;}
+.voice-stars{color:#f5a623;font-size:14px;letter-spacing:2px;}
+.voice-card h3{
+  font-size:16px;color:var(--orange-dark);margin-bottom:8px;line-height:1.5;
+}
+.voice-card p{font-size:14px;}
+.voice-disc{font-size:11px;color:#9a917f;text-align:center;margin-top:4px;}
+
+/* Q&A */
+.qa-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:12px;overflow:hidden;
+}
+.qa-item summary{
+  list-style:none;cursor:pointer;
+  display:flex;align-items:flex-start;gap:12px;
+  padding:16px;font-weight:700;font-size:15px;color:var(--navy-deep);
+}
+.qa-item summary::-webkit-details-marker{display:none;}
+.qa-q,.qa-a{
+  width:28px;height:28px;flex-shrink:0;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Zen Maru Gothic',sans-serif;font-weight:900;color:#fff;font-size:14px;
+}
+.qa-q{background:var(--navy);}
+.qa-a{background:var(--orange);}
+.qa-body{
+  display:flex;gap:12px;padding:0 16px 16px;
+  font-size:14px;
+}
+.qa-toggle{margin-left:auto;color:var(--orange);font-weight:900;flex-shrink:0;transition:transform .2s;}
+details[open] .qa-toggle{transform:rotate(45deg);}
+
+/* 院情報 */
+.clinic{background:var(--cream);}
+.clinic-table{width:100%;border-collapse:collapse;background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--line);}
+.clinic-table th,.clinic-table td{
+  padding:13px 14px;font-size:14px;border-bottom:1px solid var(--line);
+  vertical-align:top;text-align:left;
+}
+.clinic-table tr:last-child th,.clinic-table tr:last-child td{border-bottom:none;}
+.clinic-table th{width:34%;background:#f7f1e5;color:var(--navy-deep);font-weight:700;}
+.hours-table{width:100%;border-collapse:collapse;margin-top:6px;font-size:12px;}
+.hours-table th,.hours-table td{border:1px solid var(--line);padding:6px 4px;text-align:center;}
+.hours-table th{background:#f7f1e5;}
+.hours-table .on{color:var(--green-dark);font-weight:900;}
+.hours-table .off{color:#c9c1b2;}
+.map-box{
+  margin-top:16px;border-radius:14px;overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 4px 14px rgba(90,70,40,.1);
+}
+.map-box iframe{width:100%;height:320px;border:0;}
+
+/* footer */
+.footer{
+  background:var(--navy-deep);color:#a9c2da;
+  padding:28px 0 110px;text-align:center;font-size:12px;
+}
+.footer b{color:#fff;font-size:15px;display:block;margin-bottom:6px;}
+
+/* fixed bottom cta */
+.fixed-cta{
+  position:fixed;left:0;right:0;bottom:0;z-index:200;
+  background:rgba(18,42,68,.97);
+  padding:10px 12px calc(10px + env(safe-area-inset-bottom));
+  display:flex;gap:10px;max-width:100%;
+  box-shadow:0 -6px 20px rgba(0,0,0,.2);
+}
+.fixed-cta .btn{flex:1;padding:12px 8px;font-size:15px;border-radius:12px;box-shadow:none;}
+.fixed-cta .btn small{font-size:10px;}
+.fixed-cta .btn svg{width:20px;height:20px;}
+
+@media(min-width:600px){
+  .cta-btns{flex-direction:row;}
+  .cta-btns .btn{flex:1;}
+  .feature-photo img{height:260px;}
+}
+</style>
+</head>
+<body>
+
+<!-- header -->
+<header class="header">
+  <div class="header-in">
+    <div class="logo">
+      <b>しっとる整骨院</b>
+      <span>岡山市北区｜交通事故治療専門ページ</span>
+    </div>
+    <a class="header-tel" href="tel:0862000000">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+      電話する
+    </a>
+  </div>
+</header>
+
+<!-- ===== 1. ヘッドライン（写真FV） ===== -->
+<div class="hero">
+  <div class="hero-in">
+    <span class="hero-lead">交通事故に遭われた方へ</span>
+    <h1>
+      その<span class="em">むちうち</span>・<br>
+      首や腰の痛み、<br>
+      我慢しないでください
+    </h1>
+    <p class="hero-sub">「レントゲンでは異常なし」でも、痛みには原因があります。</p>
+    <div class="zero-box">
+      <div class="zl">自賠責保険適用で窓口負担</div>
+      <div class="zn">0<small>円</small></div>
+    </div>
+    <div class="hero-badges">
+      <div class="hero-badge">国家資格者<br>による施術<b>安心</b></div>
+      <div class="hero-badge">病院との<br>併院・転院<b>OK</b></div>
+      <div class="hero-badge">夜<b>20時</b>まで<br>受付</div>
+    </div>
+  </div>
+</div>
+<p class="hero-note">※窓口負担0円は自賠責保険が適用された場合です。過失割合等により異なるケースがあります。</p>
+
+<!-- CTA 1 -->
+<div class="cta">
+  <div class="wrap">
+    <p class="cta-title">まずは無料相談ください</p>
+    <p class="cta-note">「保険のことが分からない」だけでもOK。無理な通院のおすすめは一切しません。</p>
+    <div class="cta-btns">
+      <a class="btn btn-line" href="#" onclick="alert('仮リンクです（本番でLINE URLを設定）');return false;">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 5.7 2 10.2c0 4 3.4 7.4 8 8.1.3.1.7.2.8.5.1.2.1.6 0 .8l-.1.8c0 .2-.2.9.8.5s5.2-3.1 7.1-5.3C20.4 13.9 22 12.2 22 10.2 22 5.7 17.5 2 12 2z"/></svg>
+        <span class="btn-inner">LINEで無料相談<small>24時間受付・友だち追加ですぐ相談</small></span>
+        <span class="arrow"></span>
+      </a>
+      <a class="btn btn-tel" href="tel:0862000000">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+        <span class="btn-inner"><span class="cta-tel-num">086-200-0000</span><small>受付 平日・土 9:00〜20:00</small></span>
+        <span class="arrow"></span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 2. 悩みの共感 ===== -->
+<section class="nayami">
+  <div class="wrap">
+    <p class="sec-label">CHECK</p>
+    <h2 class="sec-title">事故のあと、<br>こんなことで<span class="em">お困りではありませんか？</span></h2>
+    <div class="photo"><img src="images/nayami.jpg" alt="事故後の首・肩の痛みに悩む男性" loading="lazy"></div>
+    <div class="nayami-list">
+      <div class="nayami-item"><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span>事故直後は平気だったのに、数日たって首や腰が痛み出した</div>
+      <div class="nayami-item"><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span>病院で「レントゲンは異常なし」と言われたが、痛み・しびれが続いている</div>
+      <div class="nayami-item"><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span>湿布と痛み止めだけで、よくなっている実感がない</div>
+      <div class="nayami-item"><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span>仕事が忙しく、病院の診療時間内に通えない</div>
+      <div class="nayami-item"><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span>保険会社とのやりとりや手続きが分からず不安</div>
+      <div class="nayami-item"><span class="chk"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span>整骨院に通いたいが、病院と両方通えるのか分からない</div>
+    </div>
+    <div class="nayami-close">
+      ひとつでも当てはまる方は、<br><span class="em">今すぐご相談ください。</span><br>
+      その痛み、放っておくと長引きます。
+    </div>
+  </div>
+</section>
+
+<!-- ===== 3. 問題提起 ===== -->
+<section class="risk">
+  <div class="wrap">
+    <p class="sec-label">RISK</p>
+    <h2 class="sec-title">「そのうち治る」の放置が、<br><span class="em">いちばん危険です</span></h2>
+    <div class="photo"><img src="images/accident.jpg" alt="交通事故で破損した車両" loading="lazy"></div>
+    <div class="risk-cards">
+      <div class="risk-card">
+        <h3><svg viewBox="0 0 24 24" fill="#d33a2f"><path d="M12 2L1 21h22L12 2zm1 15h-2v-2h2v2zm0-4h-2V9h2v4z"/></svg>痛み・しびれの慢性化</h3>
+        <p>むちうちは事故から数日〜数週間たって症状が出ることが多く、初期対応が遅れるほど、頭痛・めまい・しびれなどの症状が長引きやすくなります。</p>
+      </div>
+      <div class="risk-card">
+        <h3><svg viewBox="0 0 24 24" fill="#d33a2f"><path d="M12 2L1 21h22L12 2zm1 15h-2v-2h2v2zm0-4h-2V9h2v4z"/></svg>「事故とケガの関係」を証明できなくなる</h3>
+        <p>事故から日数が空いて受診すると、ケガと事故との因果関係が認められにくくなり、自賠責保険での補償（治療費・慰謝料）が受けられなくなる恐れがあります。</p>
+      </div>
+      <div class="risk-card">
+        <h3><svg viewBox="0 0 24 24" fill="#d33a2f"><path d="M12 2L1 21h22L12 2zm1 15h-2v-2h2v2zm0-4h-2V9h2v4z"/></svg>治療の「打ち切り」に応じてしまう</h3>
+        <p>まだ痛みが残っているのに、保険会社からの連絡をきっかけに通院をやめてしまうケースも。正しい知識がないまま一人で判断するのは危険です。</p>
+      </div>
+    </div>
+    <p class="risk-note">だからこそ、<span class="em">事故後はできるだけ早く</span><br>専門家に相談することが大切です。</p>
+  </div>
+</section>
+
+<!-- ===== 4. 原因の提示 ===== -->
+<section class="cause">
+  <div class="wrap">
+    <p class="sec-label">CAUSE</p>
+    <h2 class="sec-title">なぜ「異常なし」なのに<br>痛みが続くのか？</h2>
+    <div class="cause-grid">
+      <div class="cause-xray">
+        <img src="images/xray.jpg" alt="首（頸椎）のレントゲンイメージ" loading="lazy">
+        <span class="tag">レントゲンに写るのは<br>主に「骨」だけ</span>
+      </div>
+      <div class="cause-text">
+        レントゲンやMRIで確認できるのは主に「骨」の異常です。しかし、むちうちの痛みの多くは、事故の強い衝撃で傷ついた<b>筋肉・靭帯・関節まわりの組織の損傷</b>によって起こります。<br><br>
+        この「画像に写らないダメージ」こそが、異常なしと言われても痛みが続く本当の理由です。
+      </div>
+    </div>
+    <div class="point">
+      だからこそ、<b>筋肉や関節に直接アプローチできる整骨院での施術</b>が、むちうちのケアに有効なのです。
+    </div>
+  </div>
+</section>
+
+<!-- ===== 5〜7. 解決策・特徴 ===== -->
+<section>
+  <div class="wrap">
+    <p class="sec-label">REASON</p>
+    <h2 class="sec-title">しっとる整骨院が<br><span class="em">交通事故治療で選ばれる理由</span></h2>
+    <div class="feature-list">
+
+      <div class="feature">
+        <div class="feature-head"><span class="feature-num">01</span><h3>自賠責保険適用で、窓口負担0円</h3></div>
+        <div class="feature-body">交通事故によるケガの施術は自賠責保険が適用され、患者さまの窓口負担は原則0円。施術費は当院から保険会社へ直接請求するため、立て替えも不要です。</div>
+      </div>
+
+      <div class="feature">
+        <div class="feature-photo"><img src="images/shijutsu1.jpg" alt="国家資格者による丁寧な手技施術" loading="lazy"></div>
+        <div class="feature-head"><span class="feature-num">02</span><h3>国家資格者が、一人ひとりに合わせた手技施術</h3></div>
+        <div class="feature-body">国家資格（柔道整復師）を持つ施術者が、痛みの状態を丁寧に確認しながら、筋肉・関節にやさしくアプローチ。「バキバキする施術が怖い」という方もご安心ください。症状の変化に合わせて施術内容を調整します。</div>
+      </div>
+
+      <div class="feature">
+        <div class="feature-head"><span class="feature-num">03</span><h3>保険会社とのやりとりも丁寧にサポート</h3></div>
+        <div class="feature-body">「何を伝えればいいか分からない」「打ち切りの連絡が来た」など、保険会社対応の不安に寄り添います。手続きの流れや必要な連絡事項を分かりやすくご案内。必要に応じて交通事故に詳しい弁護士のご紹介も可能です。</div>
+      </div>
+
+      <div class="feature">
+        <div class="feature-photo"><img src="images/shijutsu2.jpg" alt="症状に合わせた背中・腰への施術" loading="lazy"></div>
+        <div class="feature-head"><span class="feature-num">04</span><h3>病院との併院・他院からの転院もOK</h3></div>
+        <div class="feature-body">整形外科で検査・診断を受けながら、当院でリハビリ施術を受ける「併院」が可能です。現在ほかの病院・整骨院に通っている方の転院もご自身の意思で選択できます。医師との連携を大切にしながら進めますのでご安心ください。</div>
+      </div>
+
+      <div class="feature">
+        <div class="feature-head"><span class="feature-num">05</span><h3>夜20時まで受付・予約優先制</h3></div>
+        <div class="feature-body">お仕事帰りでも通いやすいよう、平日・土曜は夜20時まで受付。予約優先制なので、待ち時間も最小限。通院の続けやすさが、早期回復への近道です。</div>
+      </div>
+
+      <div class="feature">
+        <div class="feature-head"><span class="feature-num">06</span><h3>岡山駅から徒歩圏内の通いやすい立地</h3></div>
+        <div class="feature-body">当院は岡山市北区本町、岡山駅から徒歩圏内。お勤め先やご自宅からのアクセスも良好で、事故後の定期的な通院にも負担がかかりません。</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CTA 2 -->
+<div class="cta cta-strong">
+  <div class="wrap">
+    <p class="cta-title">痛みも、手続きの不安も、<br>まとめてご相談ください</p>
+    <p class="cta-note">通院中の方の転院相談も受け付けています</p>
+    <div class="cta-btns">
+      <a class="btn btn-line" href="#" onclick="alert('仮リンクです（本番でLINE URLを設定）');return false;">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 5.7 2 10.2c0 4 3.4 7.4 8 8.1.3.1.7.2.8.5.1.2.1.6 0 .8l-.1.8c0 .2-.2.9.8.5s5.2-3.1 7.1-5.3C20.4 13.9 22 12.2 22 10.2 22 5.7 17.5 2 12 2z"/></svg>
+        <span class="btn-inner">LINEで無料相談<small>24時間受付</small></span>
+        <span class="arrow"></span>
+      </a>
+      <a class="btn btn-tel" href="tel:0862000000">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+        <span class="btn-inner"><span class="cta-tel-num">086-200-0000</span><small>受付 平日・土 9:00〜20:00</small></span>
+        <span class="arrow"></span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 6. ベネフィット ===== -->
+<section class="benefit">
+  <div class="wrap">
+    <p class="sec-label">FUTURE</p>
+    <h2 class="sec-title">きちんと治すことで、<br><span class="marker">こんな毎日を取り戻せます</span></h2>
+    <div class="photo"><img src="images/kaifuku.jpg" alt="痛みから解放されて穏やかに過ごす女性" loading="lazy"></div>
+    <div class="benefit-list">
+      <div class="benefit-item"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><div><b>朝、痛みを気にせず起きられる。</b>首や腰の重だるさから解放され、仕事や家事に集中できます。</div></div>
+      <div class="benefit-item"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><div><b>後遺症の不安なく、運転にも戻れる。</b>「また痛くなったら…」というモヤモヤを残しません。</div></div>
+      <div class="benefit-item"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><div><b>保険の手続きも、正しく・損なく完了。</b>分からないまま我慢したり、途中で治療を諦めたりせずに済みます。</div></div>
+      <div class="benefit-item"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"/></svg></span><div><b>家族との時間を、元気に楽しめる。</b>事故前と同じ生活リズムを、できるだけ早く取り戻しましょう。</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 通院の流れ ===== -->
+<section>
+  <div class="wrap">
+    <p class="sec-label">FLOW</p>
+    <h2 class="sec-title">ご来院までの流れ</h2>
+    <div class="flow-list">
+      <div class="flow-step">
+        <div class="flow-num">1</div>
+        <div class="flow-body">
+          <h3>まずは当院へご連絡ください</h3>
+          <p>LINEまたはお電話で「交通事故に遭った」とお伝えください。現在の症状と状況を伺い、必要な手順をご案内します。</p>
+          <div class="tip">💡 保険会社への連絡前でも相談OK。何から始めればいいか分からない方こそ、お気軽に。</div>
+        </div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-num">2</div>
+        <div class="flow-body">
+          <h3>病院（整形外科）で診断を受ける</h3>
+          <p>自賠責保険の適用には医師の診断が必要です。まだ受診していない方には、受診の流れも分かりやすくご案内します。</p>
+        </div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-num">3</div>
+        <div class="flow-body">
+          <h3>保険会社へ「しっとる整骨院に通院する」と連絡</h3>
+          <p>通院先は患者さまご自身が選べます。保険会社への伝え方が不安な場合は、当院がサポートします。</p>
+        </div>
+      </div>
+      <div class="flow-step">
+        <div class="flow-num">4</div>
+        <div class="flow-body">
+          <h3>施術スタート（窓口負担0円）</h3>
+          <p>症状を丁寧に確認し、お一人おひとりに合わせた施術計画で回復を目指します。費用は当院から保険会社へ直接請求します。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 8. お客様の声 ===== -->
+<section class="voice">
+  <div class="wrap">
+    <p class="sec-label">VOICE</p>
+    <h2 class="sec-title">通院された方の声</h2>
+
+    <div class="voice-card">
+      <div class="voice-head">
+        <div class="voice-avatar">T</div>
+        <div class="voice-meta">
+          <b>30代・男性（会社員）</b>
+          <span>追突事故によるむちうち</span>
+          <div class="voice-stars">★★★★★</div>
+        </div>
+      </div>
+      <h3>「異常なし」と言われ続けた首の痛みが、少しずつ楽に。</h3>
+      <p>信号待ちで追突され、数日後から首が回らないほど痛みが出ました。病院では湿布だけだったのですが、こちらでは毎回状態を確認しながら施術してくれて、仕事帰りに通えるのも助かりました。保険会社への伝え方も教えてもらえて心強かったです。</p>
+    </div>
+
+    <div class="voice-card">
+      <div class="voice-head">
+        <div class="voice-avatar f">K</div>
+        <div class="voice-meta">
+          <b>40代・女性（パート）</b>
+          <span>出合い頭の事故による腰痛</span>
+          <div class="voice-stars">★★★★★</div>
+        </div>
+      </div>
+      <h3>手続きの不安まで相談できて、安心して通えました。</h3>
+      <p>初めての事故で、保険のことが全く分からず不安でいっぱいでした。最初の相談で流れを丁寧に説明してもらえて、「病院と併院できる」ことも初めて知りました。窓口での支払いがないのも、続けやすかった理由です。</p>
+    </div>
+
+    <div class="voice-card">
+      <div class="voice-head">
+        <div class="voice-avatar g">S</div>
+        <div class="voice-meta">
+          <b>60代・男性（自営業）</b>
+          <span>他院からの転院</span>
+          <div class="voice-stars">★★★★☆</div>
+        </div>
+      </div>
+      <h3>転院してから、通うのが苦じゃなくなりました。</h3>
+      <p>最初に通っていた院は流れ作業のようで不安になり、思い切って転院しました。ここは毎回話をよく聞いてくれて、施術の説明も分かりやすい。予約制で待たされないのもありがたいです。</p>
+    </div>
+
+    <p class="voice-disc">※個人の感想であり、効果には個人差があります。（掲載内容はサンプルです）</p>
+  </div>
+</section>
+
+<!-- ===== 9. Q&A ===== -->
+<section>
+  <div class="wrap">
+    <p class="sec-label">Q&A</p>
+    <h2 class="sec-title">よくあるご質問</h2>
+
+    <details class="qa-item" open>
+      <summary><span class="qa-q">Q</span>本当に窓口負担0円で通えますか？<span class="qa-toggle">＋</span></summary>
+      <div class="qa-body"><span class="qa-a">A</span><p>自賠責保険が適用される場合、窓口でのお支払いは原則0円です。施術費は当院から保険会社へ直接請求します。過失割合などによって扱いが変わるケースもあるため、初回相談時に丁寧にご説明します。</p></div>
+    </details>
+
+    <details class="qa-item">
+      <summary><span class="qa-q">Q</span>病院に通いながら、整骨院にも通えますか？<span class="qa-toggle">＋</span></summary>
+      <div class="qa-body"><span class="qa-a">A</span><p>可能です。整形外科で定期的に診断を受けながら、当院で施術を受ける「併院」は一般的な通院方法です。経過の診断は病院で、日々のケアは通いやすい当院で、と役割を分けることで回復を後押しできます。</p></div>
+    </details>
+
+    <details class="qa-item">
+      <summary><span class="qa-q">Q</span>今通っている病院・整骨院から転院できますか？<span class="qa-toggle">＋</span></summary>
+      <div class="qa-body"><span class="qa-a">A</span><p>できます。通院先を選ぶのは患者さまご本人の権利です。保険会社へ「しっとる整骨院に通院します」と連絡いただくだけで手続きは完了します。伝え方が不安な方はサポートしますのでご安心ください。</p></div>
+    </details>
+
+    <details class="qa-item">
+      <summary><span class="qa-q">Q</span>事故から数日たって痛みが出てきました。今からでも大丈夫？<span class="qa-toggle">＋</span></summary>
+      <div class="qa-body"><span class="qa-a">A</span><p>むちうちは数日〜数週間後に症状が出ることが多く、決して珍しくありません。ただし事故から時間が空くほど事故との因果関係を証明しにくくなるため、痛みに気づいたらできるだけ早く病院の診断を受け、ご相談ください。</p></div>
+    </details>
+
+    <details class="qa-item">
+      <summary><span class="qa-q">Q</span>保険会社から治療の打ち切りを打診されました。どうすれば？<span class="qa-toggle">＋</span></summary>
+      <div class="qa-body"><span class="qa-a">A</span><p>痛みが残っているのに無理に終了する必要はありません。症状の状態を踏まえた対応方法をご案内し、必要に応じて交通事故に詳しい弁護士のご紹介も可能です。まずは一人で判断せずご相談ください。</p></div>
+    </details>
+
+    <details class="qa-item">
+      <summary><span class="qa-q">Q</span>仕事帰りに通えますか？予約は必要ですか？<span class="qa-toggle">＋</span></summary>
+      <div class="qa-body"><span class="qa-a">A</span><p>平日・土曜は夜20時まで受付しています。予約優先制のため、LINEまたはお電話でご予約のうえお越しいただくとスムーズです。当日予約もお気軽にどうぞ。</p></div>
+    </details>
+  </div>
+</section>
+
+<!-- ===== 院情報 ===== -->
+<section class="clinic">
+  <div class="wrap">
+    <p class="sec-label">ACCESS</p>
+    <h2 class="sec-title">院情報・アクセス</h2>
+    <table class="clinic-table">
+      <tr><th>院名</th><td>しっとる整骨院</td></tr>
+      <tr><th>住所</th><td>〒700-0901<br>岡山県岡山市北区本町6-36<br>第一セントラルビル4階</td></tr>
+      <tr><th>アクセス</th><td>JR「岡山駅」より徒歩約5分</td></tr>
+      <tr><th>電話</th><td><a href="tel:0862000000" style="color:var(--orange-dark);font-weight:700;">086-200-0000</a></td></tr>
+      <tr><th>受付時間</th><td>
+        平日・土 9:00〜13:00／15:00〜20:00
+        <table class="hours-table">
+          <tr><th></th><th>月</th><th>火</th><th>水</th><th>木</th><th>金</th><th>土</th><th>日祝</th></tr>
+          <tr><th>午前</th><td class="on">◯</td><td class="on">◯</td><td class="on">◯</td><td class="on">◯</td><td class="on">◯</td><td class="on">◯</td><td class="off">休</td></tr>
+          <tr><th>午後</th><td class="on">◯</td><td class="on">◯</td><td class="on">◯</td><td class="on">◯</td><td class="on">◯</td><td class="on">◯</td><td class="off">休</td></tr>
+        </table>
+      </td></tr>
+      <tr><th>定休日</th><td>日曜・祝日</td></tr>
+    </table>
+    <div class="map-box">
+      <iframe src="https://maps.google.com/maps?q=%E5%B2%A1%E5%B1%B1%E7%9C%8C%E5%B2%A1%E5%B1%B1%E5%B8%82%E5%8C%97%E5%8C%BA%E6%9C%AC%E7%94%BA6-36%20%E7%AC%AC%E4%B8%80%E3%82%BB%E3%83%B3%E3%83%88%E3%83%A9%E3%83%AB%E3%83%93%E3%83%AB&z=17&output=embed" loading="lazy" title="しっとる整骨院の地図" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- CTA 3 -->
+<div class="cta cta-strong">
+  <div class="wrap">
+    <p class="cta-title">交通事故のお悩み、<br>今日から一緒に解決しましょう</p>
+    <p class="cta-note">相談だけでも大歓迎です。無理な通院のおすすめはしません。</p>
+    <div class="cta-btns">
+      <a class="btn btn-line" href="#" onclick="alert('仮リンクです（本番でLINE URLを設定）');return false;">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 5.7 2 10.2c0 4 3.4 7.4 8 8.1.3.1.7.2.8.5.1.2.1.6 0 .8l-.1.8c0 .2-.2.9.8.5s5.2-3.1 7.1-5.3C20.4 13.9 22 12.2 22 10.2 22 5.7 17.5 2 12 2z"/></svg>
+        <span class="btn-inner">LINEで無料相談<small>24時間受付</small></span>
+        <span class="arrow"></span>
+      </a>
+      <a class="btn btn-tel" href="tel:0862000000">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+        <span class="btn-inner"><span class="cta-tel-num">086-200-0000</span><small>受付 平日・土 9:00〜20:00</small></span>
+        <span class="arrow"></span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="wrap">
+    <b>しっとる整骨院</b>
+    〒700-0901 岡山県岡山市北区本町6-36 第一セントラルビル4階<br>
+    運営：株式会社しっとる<br><br>
+    © Shittoru Seikotsuin
+  </div>
+</footer>
+
+<!-- fixed bottom CTA -->
+<div class="fixed-cta">
+  <a class="btn btn-line" href="#" onclick="alert('仮リンクです（本番でLINE URLを設定）');return false;">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 5.7 2 10.2c0 4 3.4 7.4 8 8.1.3.1.7.2.8.5.1.2.1.6 0 .8l-.1.8c0 .2-.2.9.8.5s5.2-3.1 7.1-5.3C20.4 13.9 22 12.2 22 10.2 22 5.7 17.5 2 12 2z"/></svg>
+    <span class="btn-inner">LINE相談<small>24時間受付</small></span>
+  </a>
+  <a class="btn btn-tel" href="tel:0862000000">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+    <span class="btn-inner">電話予約<small>〜20:00受付</small></span>
+  </a>
+</div>
+
+</body>
+</html>
